@@ -119,6 +119,41 @@
   .fullpack .pmeta { color: #CFCAB4; font-size: 1rem; }
   .buyernote { background: #FFF6D8; border: 2px solid var(--cobalt); border-radius: 12px; padding: .85rem 1rem; margin: .8rem 0 0; }
   .buyernote strong { color: var(--cobalt-dark); }
+  /* ---------- More books by Levenspiel ESP (cross-promo) ---------- */
+  .morebooks { margin-top: 2.2rem; padding-top: 1.7rem; border-top: 4px solid var(--cobalt); }
+  .morebooks .mb-kicker { margin: 0 0 .15rem; color: var(--coral); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .95rem; }
+  .morebooks h2 { margin-bottom: .35rem; }
+  .morebooks .mb-intro { margin: .1rem 0 1.1rem; color: var(--grey); font-size: 1.06rem; }
+  .bookgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.1rem; }
+  .bookcard { display: grid; grid-template-columns: 118px 1fr; gap: 1rem; align-items: start;
+    background: var(--paper); border: 1.5px solid var(--line); border-radius: 14px; padding: 1rem 1.05rem 1.1rem; }
+  .bookcard .bookcover img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 6px 16px rgba(16,42,74,.25); }
+  .bookcard h3 { margin: .05rem 0 .2rem; font-size: 1.22rem; color: var(--cobalt); }
+  .bookcard .bookhook { margin: 0 0 .45rem; color: var(--grey); font-size: 1rem; line-height: 1.45; }
+  .bookcard .bookprice { margin: 0 0 .6rem; font-size: 1rem; }
+  .bookcard .bookprice b { color: var(--cobalt-dark); }
+  .bookbtns { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .bbtn { font-family: "LatoBig", "Atkinson", Arial, sans-serif; display: inline-block; font-weight: 700; font-size: .95rem; text-decoration: none;
+    padding: .5rem .75rem; border-radius: 9px; background: var(--cobalt); color: #fff; }
+  .bbtn:hover { background: var(--cobalt-dark); }
+  .bbtn.gold { background: var(--gold); color: var(--navy); }
+  .bbtn.gold:hover { background: #FFD23F; }
+  .bookpromo { display: inline-block; margin: 0 0 .35rem; padding: .2rem .65rem .22rem; border-radius: 999px;
+    font-family: "LatoBig", "Atkinson", Arial, sans-serif; font-weight: 700; font-size: .88rem; line-height: 1.3;
+    background: var(--gold); color: var(--navy); border: 2px solid var(--coral); }
+  .allbooks { margin-top: 1.2rem; background: var(--paper); border: 1.5px solid var(--line); border-radius: 14px; padding: 1rem 1.15rem 1.05rem; }
+  .allbooks h3 { margin: 0 0 .35rem; font-size: 1.2rem; color: var(--navy); }
+  .allbooks ul { list-style: none; margin: 0; padding: 0; }
+  .allbooks li { padding: .55rem 0; border-bottom: 1px solid #E6DFC4; }
+  .allbooks li:last-child { border-bottom: 0; padding-bottom: 0; }
+  .allbooks .ab-title { font-weight: 700; color: var(--navy); font-size: 1.04rem; }
+  .allbooks .ab-this { display: inline-block; margin-left: .3rem; color: var(--coral); font-weight: 700; font-size: .92rem; }
+  .allbooks .ab-free { display: inline-block; margin-left: .3rem; vertical-align: .08em; padding: .05rem .55rem; border-radius: 999px;
+    font-family: "LatoBig", "Atkinson", Arial, sans-serif; font-weight: 700; font-size: .8rem; line-height: 1.35;
+    background: var(--gold); color: var(--navy); border: 1.5px solid var(--coral); }
+  .allbooks .ab-links { display: block; margin-top: .1rem; font-size: .95rem; color: var(--grey); }
+  .allbooks .ab-links a { font-weight: 700; }
+  .allbooks .ab-old .ab-title { font-size: .96rem; font-weight: 700; color: var(--grey); }
   footer { margin-top: 2.5rem; background: var(--cobalt); color: #fff; padding: 1.6rem 0 2rem; font-size: .98rem; }
   footer a { color: #FFF1B8; }
   footer p { margin: .35rem 0; }
@@ -129,6 +164,7 @@
     .sample { grid-template-columns: 1fr; }
     .sample img { max-width: 200px; margin: 0 auto; display: block; }
     .pricebar .pmeta { text-align: left; }
+    .bookcard { grid-template-columns: 92px 1fr; gap: .8rem; }
   }
   @media print {
     .topband, .copy, .chnav, .hero img, .sample img, .dl .btn, footer .totop { display: none !important; }
@@ -938,6 +974,69 @@
           <a href="https://www.amazon.com/dp/B0HWWM6YM4" target="_blank" rel="noopener">Kindle edition on Amazon ↗</a>
           <a href="https://www.amazon.com/dp/B0HWYZDF8V" target="_blank" rel="noopener">Paperback on Amazon ↗</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="more-books" aria-labelledby="mb-title">
+    <div class="morebooks">
+      <p class="mb-kicker">From the author · Levenspiel ESP</p>
+      <h2 id="mb-title">More books by Levenspiel ESP</h2>
+      <p class="mb-intro">More Large Print, gift-ready reads for your family — and every Levenspiel ESP title in one list.</p>
+      <div class="bookgrid">
+        <article class="bookcard">
+          <div class="bookcover">
+            <img src="../assets/books/did-we-really-1960s.jpg" alt="Book cover: Did We Really Do That?! — The 1960s (Large Print)" loading="lazy" width="400" height="600">
+          </div>
+          <div>
+            <h3>Did We Really Do That?! — The 1960s (Large Print)</h3>
+            <p class="bookhook">300+ Nostalgic Trivia Questions, Odd Facts &amp; Family Conversation Starters</p>
+            <p class="bookprice">Paperback <b>$12.99</b> · Kindle <b>$4.99</b></p>
+            <div class="bookbtns">
+              <a class="bbtn" href="https://www.amazon.com/dp/B0HX3JWT6Y" target="_blank" rel="noopener">Kindle eBook ($4.99) on Amazon ↗</a>
+              <a class="bbtn" href="https://www.amazon.com/dp/B0HX3K3RJ7" target="_blank" rel="noopener">Paperback ($12.99) on Amazon ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="bookcard">
+          <div class="bookcover">
+            <img src="../assets/books/lets-eat-sometime.jpg" alt="Book cover: “Let’s Eat Sometime” Means Goodbye" loading="lazy" width="400" height="640">
+          </div>
+          <div>
+            <!-- ══ PROMO · 《"Let's Eat Sometime" Means Goodbye》 Kindle FREE promotion · Dec 21–23, 2026 (PST) = until Dec 24, 2026 16:59 KST.
+                 After the promotion ends (Dec 24, 2026 KST): delete the next <p class="bookpromo"> line. ══ -->
+            <p class="bookpromo">🎁 FREE on Kindle Dec 21–23 (PST) · Reg. $4.99</p>
+            <h3>“Let’s Eat Sometime” Means Goodbye</h3>
+            <p class="bookhook">50 Unwritten Rules of Everyday Korea No Guidebook Will Tell You</p>
+            <p class="bookprice">Kindle <b>$4.99</b> · Paperback <b>$12.99</b></p>
+            <div class="bookbtns">
+              <a class="bbtn gold" href="https://www.amazon.com/dp/B0HWWM6YM4" target="_blank" rel="noopener">Kindle eBook on Amazon ↗</a>
+              <a class="bbtn" href="https://www.amazon.com/dp/B0HWYZDF8V" target="_blank" rel="noopener">Paperback on Amazon ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="allbooks">
+        <h3>All Books by Levenspiel ESP</h3>
+        <ul>
+          <li>
+            <span class="ab-title">Did We Really Do That?! — The 1960s (Large Print)</span>
+            <span class="ab-links"><a href="https://www.amazon.com/dp/B0HX3JWT6Y" target="_blank" rel="noopener">Kindle $4.99 ↗</a> · <a href="https://www.amazon.com/dp/B0HX3K3RJ7" target="_blank" rel="noopener">Paperback $12.99 ↗</a></span>
+          </li>
+          <li>
+            <span class="ab-title">AI for Seniors Made Easy (Large Print)</span> <span class="ab-this">(You're reading this one!)</span>
+            <span class="ab-links"><a href="https://www.amazon.com/dp/B0HX2TK5V9" target="_blank" rel="noopener">Kindle $9.99 ↗</a> · <a href="https://www.amazon.com/dp/B0HX47GKMR" target="_blank" rel="noopener">Paperback $16.99 ↗</a></span>
+          </li>
+          <li>
+            <!-- ══ PROMO · delete the next small FREE tag after Dec 24, 2026 KST ══ -->
+            <span class="ab-title">“Let’s Eat Sometime” Means Goodbye</span> <span class="ab-free">🎁 FREE on Kindle Dec 21–23</span>
+            <span class="ab-links"><a href="https://www.amazon.com/dp/B0HWWM6YM4" target="_blank" rel="noopener">Kindle $4.99 ↗</a> · <a href="https://www.amazon.com/dp/B0HWYZDF8V" target="_blank" rel="noopener">Paperback $12.99 ↗</a></span>
+          </li>
+          <li class="ab-old">
+            <span class="ab-title">K-POP Inc. : Music, Markets, and Soft Power</span>
+            <span class="ab-links"><a href="https://www.amazon.com/dp/B0FR4BPQ6M" target="_blank" rel="noopener">Kindle $4.99 ↗</a> · <a href="https://www.amazon.com/dp/B0FR9HGSWJ" target="_blank" rel="noopener">Paperback $9.99 ↗</a></span>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
