@@ -172,6 +172,16 @@
     .pcard, .dlcard, .checkcard { break-inside: avoid; border: 1px solid #555; }
     a { color: #000; text-decoration: none; }
   }
+  /* ---------- honest review ask (Amazon) — added 2026-12-23 ---------- */
+  .reviewask { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .9rem 1.4rem;
+    margin: 1.6rem 0 0; padding: 1.05rem 1.2rem; background: var(--paper); border: 2px solid var(--cobalt);
+    border-left: 10px solid var(--gold); border-radius: 14px; box-shadow: 0 3px 0 rgba(16, 42, 74, .10); }
+  .reviewask .rv-copy { flex: 1 1 300px; min-width: 0; }
+  .reviewask .rv-kicker { margin: 0 0 .15rem; color: var(--coral); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .9rem; }
+  .reviewask h2 { margin: 0 0 .15rem; font-size: clamp(1.4rem, 2.8vw, 1.75rem); }
+  .reviewask .rv-text { margin: 0; color: var(--grey); font-size: 1.05rem; line-height: 1.5; }
+  .reviewask .bbtn { flex: 0 0 auto; font-size: 1rem; padding: .65rem .95rem; }
+  @media (max-width: 560px) { .reviewask .bbtn { width: 100%; text-align: center; } }
 </style>
 </head>
 <body id="top">
@@ -1039,6 +1049,18 @@
           </li>
         </ul>
       </div>
+    </div>
+  </section>
+  <!-- ══ HONEST REVIEW ASK · links to the Amazon review form for this book (Kindle ASIN B0HX2TK5V9).
+       No star rating, no incentive, no popup. ══ -->
+  <section class="sec" id="review" aria-labelledby="rv-title">
+    <div class="reviewask">
+      <div class="rv-copy">
+        <p class="rv-kicker">Thank you for reading</p>
+        <h2 id="rv-title">Enjoyed the book?</h2>
+        <p class="rv-text">A quick, honest review on Amazon helps fellow readers discover it.</p>
+      </div>
+      <a class="bbtn gold" href="https://www.amazon.com/review/create-review?asin=B0HX2TK5V9" target="_blank" rel="noopener">Leave an Honest Review on Amazon ↗</a>
     </div>
   </section>
 </main>
