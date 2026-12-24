@@ -191,16 +191,26 @@
   .reviewask .rv-text { margin: 0; color: var(--grey); font-size: 1.05rem; line-height: 1.5; }
   .reviewask .bbtn { flex: 0 0 auto; font-size: 1rem; padding: .65rem .95rem; }
   @media (max-width: 560px) { .reviewask .bbtn { width: 100%; text-align: center; } }
+  /* ---------- imprint line + maker’s note (ClearPage Guides) — added 2026-12-25 ---------- */
+  .imprint-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .7rem; margin: 0 0 .35rem; }
+  .imprint-name { font-family: "LatoBig", "Atkinson", Arial, sans-serif; font-weight: 900; font-size: .95rem; letter-spacing: .14em; text-transform: uppercase; color: var(--navy); }
+  .imprint-sub { font-size: .98rem; color: var(--grey); }
+  .makernote { background: #FFF6D8; border: 2px solid var(--cobalt); border-left: 10px solid var(--coral-bright); border-radius: 14px; padding: 1.05rem 1.25rem 1rem; margin-top: .7rem; }
+  .makernote .mn-kicker { margin: 0 0 .1rem; color: var(--coral); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .9rem; }
+  .makernote h2 { margin: 0 0 .4rem; font-size: clamp(1.35rem, 2.9vw, 1.75rem); }
+  .makernote p { margin: 0 0 .5rem; font-size: 1.12rem; line-height: 1.58; max-width: 68ch; }
+  .makernote .mn-sign { margin: 0; font-size: .95rem; color: var(--grey); font-weight: 700; }
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#sample-prompts">Skip to the 5 free sample prompts</a>
-<div class="topband">Large Print Edition · Free Preview</div>
+<div class="topband">ClearPage Guides · Large Print Edition · Free Preview</div>
 <main class="wrap">
 
   <section class="hero" aria-labelledby="book-title">
     <img src="cover.png" alt="Book cover: AI for Seniors Made Easy (Large Print)" width="800" height="1200">
     <div>
+      <p class="imprint-line"><span class="imprint-name">ClearPage Guides</span><span class="imprint-sub">A Practical Large-Print Series · distributed with Levenspiel ESP</span></p>
       <div class="kicker">AI for Seniors Made Easy (Large Print)</div>
       <h1 id="book-title">Free Preview</h1>
       <p class="sub"><strong>Free Preview: 5 Sample Prompts + 1 Printable Scam Checklist</strong> — plus a free sample chapter of <em>“Let’s Eat Sometime” Means Goodbye</em>.</p>
@@ -210,6 +220,16 @@
         <div class="pmeta">142 pages · 8.5 × 11 in<br><a class="buybtn" href="https://www.amazon.com/dp/B0HX2TK5V9" target="_blank" rel="noopener">Buy Kindle eBook ($9.99) on Amazon ↗</a> <a class="buybtn" href="https://www.amazon.com/dp/B0HX47GKMR" target="_blank" rel="noopener">Buy Paperback ($16.99) on Amazon ↗</a></div>
       </div>
       <p class="promise"><strong>Free to read and print.</strong> No sign-up. No email address needed. No surprise charges.</p>
+    </div>
+  </section>
+
+  <!-- ══ MAKER’S NOTE · “Why this guide exists” ══ -->
+  <section class="sec" id="why" aria-labelledby="mn-title">
+    <div class="makernote">
+      <p class="mn-kicker">Why this guide exists</p>
+      <h2 id="mn-title">Big letters, one step at a time</h2>
+      <p>My parents came to smartphones late, and I kept watching them freeze at the same moments — a delivery text that might be a scam, a new AI button they were afraid to press. They didn’t need a manual written for engineers; they needed big letters, short steps and plain words. So I wrote this guide the way I’d explain it at their kitchen table: one step per line, nothing important hidden in the fine print.</p>
+      <p class="mn-sign">— ClearPage Guides · A Practical Large-Print Series · distributed with Levenspiel ESP</p>
     </div>
   </section>
 
@@ -441,7 +461,7 @@
 
 <footer>
   <div class="wrap">
-    <p><strong>AI for Seniors Made Easy (Large Print)</strong> — Free Preview · © 2026 Levenspiel ESP.</p>
+    <p><strong>AI for Seniors Made Easy (Large Print)</strong> — Free Preview · A ClearPage Guides book · distributed with Levenspiel ESP · © 2026 Levenspiel ESP.</p>
     <p>This page is independent and is not affiliated with, sponsored by or endorsed by any company that makes AI assistants. Product names and trademarks belong to their owners. For general learning only — not medical, legal or financial advice. In an emergency, call 911.</p>
     <p><a href="#top" class="totop">Back to top ↑</a></p>
   </div>
